@@ -1,0 +1,6 @@
+{
+  "name": "Liberty Plumbing",
+  "description": "Licensed residential and commercial plumbing serving New Waverly, Willis, Conroe, Montgomery, and Huntsville, Texas. Texas License RMPL38911.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
